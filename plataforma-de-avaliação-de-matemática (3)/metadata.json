@@ -1,0 +1,5 @@
+{
+  "name": "Plataforma de Avaliação de Matemática",
+  "description": "Uma plataforma de avaliação de matemática de múltipla escolha que fornece notas instantâneas e feedback detalhado sobre as respostas incorretas.",
+  "requestFramePermissions": []
+}
